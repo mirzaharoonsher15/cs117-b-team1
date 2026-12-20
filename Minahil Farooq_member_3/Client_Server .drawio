@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Client-Server" id="cs1">
+    <mxGraphModel dx="968" dy="521" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=0;align=center;fontSize=24;fontStyle=1;fontFamily=Arial;" value="NUST Rides: Client-Server Architecture" vertex="1">
+          <mxGeometry height="50" width="500" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f7fbff;strokeColor=#2b6cb0;strokeWidth=3;align=center;verticalAlign=middle;spacingLeft=20;spacingTop=20;fontSize=14;fontFamily=Arial;fontColor=#222222;" value="Client (Student&#39;s Mobile Phone)&#xa;&#xa;NUST Rides mobile screens:&#xa;   - Search&#xa;   - Offer Ride&#xa;   - Booking&#xa;&#xa;User input forms&#xa;Sector / gate selector&#xa;Push notification receiver" vertex="1">
+          <mxGeometry height="324" width="288" x="60" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="server" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f7fbff;strokeColor=#2f855a;strokeWidth=3;align=center;verticalAlign=middle;spacingLeft=20;spacingTop=20;fontSize=14;fontFamily=Arial;fontColor=#222222;" value="Server (NUST Rides Cloud&#xa;Backend &amp; Database)&#xa;&#xa;@student.nust.edu.pk authentication&#xa;&#xa;Database tables:&#xa;   - Users&#xa;   - Ride_Offers&#xa;   - Bookings&#xa;&#xa;2km route-matching logic&#xa;Notification service" vertex="1">
+          <mxGeometry height="327" width="308" x="652" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=2.5;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="230" as="sourcePoint" />
+            <mxPoint x="640" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=2.5;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="380" as="sourcePoint" />
+            <mxPoint x="360" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1" parent="1" style="text;html=0;align=center;verticalAlign=middle;fontSize=14;fontFamily=Arial;fontColor=#333333;whiteSpace=wrap;" value="HTTP/API Requests:&#xa;Login verification&#xa;Search rides (Sector/Gate/Time)&#xa;Post ride offer&#xa;Seat booking request" vertex="1">
+          <mxGeometry height="110" width="280" x="360" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" parent="1" style="text;html=0;align=center;verticalAlign=middle;fontSize=14;fontFamily=Arial;fontColor=#333333;whiteSpace=wrap;" value="JSON Responses &amp; Push Alerts:&#xa;Matching NUST drivers list&#xa;Booking acceptance/rejection alerts&#xa;Live trip status updates" vertex="1">
+          <mxGeometry height="110" width="301" x="351" y="395" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
